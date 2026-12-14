@@ -75,7 +75,7 @@
 
         main {
             flex: 1;
-            max-width: 800px;
+            max-width: 860px;
             margin: 2rem auto;
             padding: 0 1rem;
             width: 100%;
@@ -99,6 +99,16 @@
         h2 {
             color: var(--secondary-color);
             margin-bottom: 1rem;
+        }
+
+        .subsection-title {
+            color: var(--text-color);
+            font-size: 1.25rem;
+            margin-top: 1.8rem;
+            margin-bottom: 0.5rem;
+            text-align: left;
+            border-left: 4px solid var(--primary-color);
+            padding-left: 10px;
         }
 
         p {
@@ -140,8 +150,22 @@
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 1.5rem;
-            margin-top: 1.5rem;
+            margin-top: 1rem;
             text-align: center;
+        }
+
+        .freebies-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            .freebies-grid-3 {
+                grid-template-columns: 1fr;
+            }
         }
 
         .freebie-item {
@@ -321,7 +345,37 @@
             
             <div class="card">
                 <h2>🎨 Free Coloring Pages & Books</h2>
-                <p>Download free black & white covers or grab your physical copy on Amazon!</p>
+                <p>Grab your crayons! Download free coloring covers for all Hoopsy & Quacky adventures.</p>
+
+                <h3 class="subsection-title">Our Christmas Adventures</h3>
+                <div class="freebies-grid-3">
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_JAMMED_CHristmas_BW.png" alt="OOPS! WE JAMMED CHRISTMAS!">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">COMING SOON</span>
+                        <h3>OOPS! WE JAMMED CHRISTMAS!</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_JAMMED_CHristmas_BW.pdf', '1adC_JAMMED_CHristmas_BW.pdf')">📥 Download PDF (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="The Christmas Delivery LAST MINUTE">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">COMING SOON</span>
+                        <h3>The Christmas Delivery LAST MINUTE</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 Download PDF (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_ELVE'S_Christmas_BW.png" alt="WHAT HAPPENED TO THE ELVES' CHRISTMAS?">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">COMING SOON</span>
+                        <h3>WHAT HAPPENED TO THE ELVES' CHRISTMAS?</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile(&quot;FREE_COVERS/1adC_ELVE'S_Christmas_BW.pdf&quot;, &quot;1adC_ELVE'S_Christmas_BW.pdf&quot;)">📥 Download PDF (A4)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">All Other Stories</h3>
                 <div class="freebies-grid">
                     <div class="freebie-item">
                         <img src="FREE_COVERS/1adC_HALLOWEEN_BW.png" alt="Mystery in Hauntville">
@@ -329,14 +383,6 @@
                         <h3>Mystery in Hauntville</h3>
                         <div class="actions-wrapper">
                             <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_HALLOWEEN_BW.pdf', '1adC_HALLOWEEN_BW.pdf')">📥 Download PDF (A4)</button>
-                        </div>
-                    </div>
-                    <div class="freebie-item">
-                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="The Christmas Delivery LAST-MINUTE">
-                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">COMING SOON</span>
-                        <h3>The Christmas Delivery LAST-MINUTE</h3>
-                        <div class="actions-wrapper">
-                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 Download PDF (A4)</button>
                         </div>
                     </div>
                     <div class="freebie-item">
@@ -392,7 +438,37 @@
             
             <div class="card">
                 <h2>🎨 Kostenlose Ausmalbilder & Bücher</h2>
-                <p>Lade kostenlose Ausmalbilder herunter oder hole dir dein Buch auf Amazon!</p>
+                <p>Schnapp dir die Stifte! Lade kostenlose Ausmalbilder für alle Abenteuer von Hoopsy & Quacky herunter.</p>
+
+                <h3 class="subsection-title">Unsere Weihnachtsabenteuer</h3>
+                <div class="freebies-grid-3">
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_JAMMED_CHristmas_BW.png" alt="UPS! WEIHNACHTEN KLEMMT!">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">DEMNÄCHST</span>
+                        <h3>UPS! WEIHNACHTEN KLEMMT!</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_JAMMED_CHristmas_BW.pdf', '1adC_JAMMED_CHristmas_BW.pdf')">📥 PDF Herunterladen (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="Die WEIHNACHTSLIEFERUNG LAST MINUTE">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">DEMNÄCHST</span>
+                        <h3>Die WEIHNACHTSLIEFERUNG LAST MINUTE</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 PDF Herunterladen (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_ELVE'S_Christmas_BW.png" alt="WO IST DAS WICTHEL WEIHNACHTEN?">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">DEMNÄCHST</span>
+                        <h3>WO IST DAS WICTHEL WEIHNACHTEN?</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile(&quot;FREE_COVERS/1adC_ELVE'S_Christmas_BW.pdf&quot;, &quot;1adC_ELVE'S_Christmas_BW.pdf&quot;)">📥 PDF Herunterladen (A4)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Alle anderen Geschichten</h3>
                 <div class="freebies-grid">
                     <div class="freebie-item">
                         <img src="FREE_COVERS/1adC_HALLOWEEN_BW.png" alt="Die Rätsel von HAUNTVILLE">
@@ -400,14 +476,6 @@
                         <h3>Die Rätsel von HAUNTVILLE</h3>
                         <div class="actions-wrapper">
                             <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_HALLOWEEN_BW.pdf', '1adC_HALLOWEEN_BW.pdf')">📥 PDF Herunterladen (A4)</button>
-                        </div>
-                    </div>
-                    <div class="freebie-item">
-                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="Die WEIHNACHTSLIEFERUNG LAST-MINUTE">
-                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">DEMNÄCHST</span>
-                        <h3>Die WEIHNACHTSLIEFERUNG LAST-MINUTE</h3>
-                        <div class="actions-wrapper">
-                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 PDF Herunterladen (A4)</button>
                         </div>
                     </div>
                     <div class="freebie-item">
@@ -463,27 +531,49 @@
             
             <div class="card">
                 <h2>🎨 Disegni da Colorare & Libri della Serie</h2>
-                <p>Scarica gratis le copertine in bianco e nero o acquista la tua copia cartacea su Amazon!</p>
+                <p>Prendi i pastelli! Scarica gratis e colora le copertine di tutte le avventure di Hoopsy & Quacky!</p>
+
+                <h3 class="subsection-title">Le nostre avventure natalizie</h3>
+                <div class="freebies-grid-3">
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_JAMMED_CHristmas_BW.png" alt="OPS! ABBIAMO INCEPPATO IL NATALE!">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">IN ARRIVO</span>
+                        <h3>OPS! ABBIAMO INCEPPATO IL NATALE!</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_JAMMED_CHristmas_BW.pdf', '1adC_JAMMED_CHristmas_BW.pdf')">📥 Scarica PDF (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="CONSEGNA di NATALE LAST MINUTE">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">IN ARRIVO</span>
+                        <h3>CONSEGNA di NATALE LAST MINUTE</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 Scarica PDF (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_ELVE'S_Christmas_BW.png" alt="DOV’È FINITO IL NATALE DEGLI ELFI?">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">IN ARRIVO</span>
+                        <h3>DOV’È FINITO IL NATALE DEGLI ELFI?</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile(&quot;FREE_COVERS/1adC_ELVE'S_Christmas_BW.pdf&quot;, &quot;1adC_ELVE'S_Christmas_BW.pdf&quot;)">📥 Scarica PDF (A4)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Tutte le altre storie</h3>
                 <div class="freebies-grid">
                     <div class="freebie-item">
                         <img src="FREE_COVERS/1adC_HALLOWEEN_BW.png" alt="Mistero a Hauntville">
-                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">COMING SOON</span>
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">IN ARRIVO</span>
                         <h3>Mistero a Hauntville</h3>
                         <div class="actions-wrapper">
                             <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_HALLOWEEN_BW.pdf', '1adC_HALLOWEEN_BW.pdf')">📥 Scarica PDF (A4)</button>
                         </div>
                     </div>
                     <div class="freebie-item">
-                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="CONSEGNA di NATALE LAST_MINUTE">
-                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">COMING SOON</span>
-                        <h3>CONSEGNA di NATALE LAST_MINUTE</h3>
-                        <div class="actions-wrapper">
-                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 Scarica PDF (A4)</button>
-                        </div>
-                    </div>
-                    <div class="freebie-item">
                         <img src="FREE_COVERS/1adC_beach_BW.png" alt="SOLE SPIAGGIA e SORPRESE">
-                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">COMING SOON</span>
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">IN ARRIVO</span>
                         <h3>SOLE SPIAGGIA e SORPRESE</h3>
                         <div class="actions-wrapper">
                             <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_beach_BW.pdf', '1adC_beach_BW.pdf')">📥 Scarica PDF (A4)</button>
@@ -491,7 +581,7 @@
                     </div>
                     <div class="freebie-item">
                         <img src="FREE_COVERS/1adC_FOOTBALL_BW.png" alt="GOALS e NUOVI AMICI!">
-                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">COMING SOON</span>
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">IN ARRIVO</span>
                         <h3>GOALS e NUOVI AMICI!</h3>
                         <div class="actions-wrapper">
                             <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_FOOTBALL_BW.pdf', '1adC_FOOTBALL_BW.pdf')">📥 Scarica PDF (A4)</button>
@@ -499,7 +589,7 @@
                     </div>
                     <div class="freebie-item">
                         <img src="FREE_COVERS/1adC_CHEESE_BW.png" alt="La CORSA-RINCORSA del FORMAGGIO">
-                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">COMING SOON</span>
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">IN ARRIVO</span>
                         <h3>La CORSA-RINCORSA del FORMAGGIO</h3>
                         <div class="actions-wrapper">
                             <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHEESE_BW.pdf', '1adC_CHEESE_BW.pdf')">📥 Scarica PDF (A4)</button>
@@ -534,7 +624,37 @@
             
             <div class="card">
                 <h2>🎨 Coloriages Gratuits & Livres</h2>
-                <p>Téléchargez des coloriages gratuits ou achetez votre livre sur Amazon !</p>
+                <p>À vos crayons ! Téléchargez gratuitement les coloriages de toutes les aventures de Hoopsy & Quacky.</p>
+
+                <h3 class="subsection-title">Nos aventures de Noël</h3>
+                <div class="freebies-grid-3">
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_JAMMED_CHristmas_BW.png" alt="OUPS ! ON A BLOQUÉ NOËL !">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">BIENTÔT DISPONIBLE</span>
+                        <h3>OUPS ! ON A BLOQUÉ NOËL !</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_JAMMED_CHristmas_BW.pdf', '1adC_JAMMED_CHristmas_BW.pdf')">📥 Télécharger PDF (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="La LIVRAISON DE NOËL LAST MINUTE">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">BIENTÔT DISPONIBLE</span>
+                        <h3>La LIVRAISON DE NOËL LAST MINUTE</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 Télécharger PDF (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_ELVE'S_Christmas_BW.png" alt="OÙ EST PASSÉ LE NOËL DES LUTINS ?">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">BIENTÔT DISPONIBLE</span>
+                        <h3>OÙ EST PASSÉ LE NOËL DES LUTINS ?</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile(&quot;FREE_COVERS/1adC_ELVE'S_Christmas_BW.pdf&quot;, &quot;1adC_ELVE'S_Christmas_BW.pdf&quot;)">📥 Télécharger PDF (A4)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Toutes les autres histoires</h3>
                 <div class="freebies-grid">
                     <div class="freebie-item">
                         <img src="FREE_COVERS/1adC_HALLOWEEN_BW.png" alt="Mystère à Hauntville">
@@ -542,14 +662,6 @@
                         <h3>Mystère à Hauntville</h3>
                         <div class="actions-wrapper">
                             <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_HALLOWEEN_BW.pdf', '1adC_HALLOWEEN_BW.pdf')">📥 Télécharger PDF (A4)</button>
-                        </div>
-                    </div>
-                    <div class="freebie-item">
-                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="La LIVRAISON DE NOËL LAST-MINUTE">
-                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">BIENTÔT DISPONIBLE</span>
-                        <h3>La LIVRAISON DE NOËL LAST-MINUTE</h3>
-                        <div class="actions-wrapper">
-                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 Télécharger PDF (A4)</button>
                         </div>
                     </div>
                     <div class="freebie-item">
@@ -605,7 +717,37 @@
             
             <div class="card">
                 <h2>🎨 Páginas para Colorear & Libros</h2>
-                <p>¡Descarga cubiertas para colorear gratis o compra tu libro en Amazon!</p>
+                <p>¡Prepara los colores! Descarga gratis y colorea las cubiertas de todas las aventuras de Hoopsy & Quacky.</p>
+
+                <h3 class="subsection-title">Nuestras aventuras navideñas</h3>
+                <div class="freebies-grid-3">
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_JAMMED_CHristmas_BW.png" alt="¡UPS!¡ATORAMOS LA NAVIDAD!">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">PRÓXIMAMENTE</span>
+                        <h3>¡UPS!¡ATORAMOS LA NAVIDAD!</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_JAMMED_CHristmas_BW.pdf', '1adC_JAMMED_CHristmas_BW.pdf')">📥 Descargar PDF (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="La ENTREGA DE NAVIDAD LAST MINUTE">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">PRÓXIMAMENTE</span>
+                        <h3>La ENTREGA DE NAVIDAD LAST MINUTE</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 Descargar PDF (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_ELVE'S_Christmas_BW.png" alt="¿QUÉ PASÓ CON LA NAVIDAD DE LOS ELFOS?">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">PRÓXIMAMENTE</span>
+                        <h3>¿QUÉ PASÓ CON LA NAVIDAD DE LOS ELFOS?</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile(&quot;FREE_COVERS/1adC_ELVE'S_Christmas_BW.pdf&quot;, &quot;1adC_ELVE'S_Christmas_BW.pdf&quot;)">📥 Descargar PDF (A4)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Todas las demás historias</h3>
                 <div class="freebies-grid">
                     <div class="freebie-item">
                         <img src="FREE_COVERS/1adC_HALLOWEEN_BW.png" alt="Misterio en Hauntville">
@@ -613,14 +755,6 @@
                         <h3>Misterio en Hauntville</h3>
                         <div class="actions-wrapper">
                             <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_HALLOWEEN_BW.pdf', '1adC_HALLOWEEN_BW.pdf')">📥 Descargar PDF (A4)</button>
-                        </div>
-                    </div>
-                    <div class="freebie-item">
-                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="La ENTREGA DE NAVIDAD LAST-MINUTE">
-                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">PRÓXIMAMENTE</span>
-                        <h3>La ENTREGA DE NAVIDAD LAST-MINUTE</h3>
-                        <div class="actions-wrapper">
-                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 Descargar PDF (A4)</button>
                         </div>
                     </div>
                     <div class="freebie-item">
@@ -676,7 +810,37 @@
             
             <div class="card">
                 <h2>🎨 Gratis Målarbilder & Böcker</h2>
-                <p>Ladda ner gratis målarbilder eller köp din bok på Amazon!</p>
+                <p>Ta fram färgpennorna! Ladda ner och måla omslagen till alla Hoopsy & Quackys äventyr.</p>
+
+                <h3 class="subsection-title">Våra juläventyr</h3>
+                <div class="freebies-grid-3">
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_JAMMED_CHristmas_BW.png" alt="OJ DÅ! VI STÄLLDE TILL DET FÖR JULEN!">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">KOMMER SNART</span>
+                        <h3>OJ DÅ! VI STÄLLDE TILL DET FÖR JULEN!</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_JAMMED_CHristmas_BW.pdf', '1adC_JAMMED_CHristmas_BW.pdf')">📥 Ladda ner PDF (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="Den JULLEVERANSEN LAST MINUTE">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">KOMMER SNART</span>
+                        <h3>Den JULLEVERANSEN LAST MINUTE</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 Ladda ner PDF (A4)</button>
+                        </div>
+                    </div>
+                    <div class="freebie-item">
+                        <img src="FREE_COVERS/1adC_ELVE'S_Christmas_BW.png" alt="VART TOG TOMTARNAS JUL VÄGEN?">
+                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">KOMMER SNART</span>
+                        <h3>VART TOG TOMTARNAS JUL VÄGEN?</h3>
+                        <div class="actions-wrapper">
+                            <button class="btn btn-small" onclick="downloadFile(&quot;FREE_COVERS/1adC_ELVE'S_Christmas_BW.pdf&quot;, &quot;1adC_ELVE'S_Christmas_BW.pdf&quot;)">📥 Ladda ner PDF (A4)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Alla andra berättelser</h3>
                 <div class="freebies-grid">
                     <div class="freebie-item">
                         <img src="FREE_COVERS/1adC_HALLOWEEN_BW.png" alt="Mysteriet i Hauntville">
@@ -684,14 +848,6 @@
                         <h3>Mysteriet i Hauntville</h3>
                         <div class="actions-wrapper">
                             <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_HALLOWEEN_BW.pdf', '1adC_HALLOWEEN_BW.pdf')">📥 Ladda ner PDF (A4)</button>
-                        </div>
-                    </div>
-                    <div class="freebie-item">
-                        <img src="FREE_COVERS/1adC_CHRISTMAS_BW.png" alt="Den JULLEVERANSEN LAST-MINUTE">
-                        <span style="background-color: #ff6b6b; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-bottom: 8px;">KOMMER SNART</span>
-                        <h3>Den JULLEVERANSEN LAST-MINUTE</h3>
-                        <div class="actions-wrapper">
-                            <button class="btn btn-small" onclick="downloadFile('FREE_COVERS/1adC_CHRISTMAS_BW.pdf', '1adC_CHRISTMAS_BW.pdf')">📥 Ladda ner PDF (A4)</button>
                         </div>
                     </div>
                     <div class="freebie-item">
